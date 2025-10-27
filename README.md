@@ -37,7 +37,9 @@ Users can easily generate strong passwords by selecting preferred character type
 ⭐ Installation & Setup : 
 
    👍 Clone the repository -- 
+   
          1. git clone https://github.com/Yashtiwari515/Password_Generator_App.git
+         
          2. cd passwordgenerator
 
    👍 Install dependencies -- npm install
@@ -45,14 +47,18 @@ Users can easily generate strong passwords by selecting preferred character type
    👍 Start the Expo server -- npm start
    
    👍 Run the app -- 
+   
          1. for Android: npm run android
+         
          2. For iOS (Mac only): npm run ios
+         
          3. For Web: npm run web
 
 
 🧾 Validation Schema :
 
    ✌️ Password length:
+   
         1. Minimum: 4 characters
         
         2. Maximum: 16 characters
